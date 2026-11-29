@@ -18,7 +18,7 @@ Changed dates move the existing events. Rows removed from the sheet disappear fr
 In Calendar on your Mac, choose **File → New Calendar Subscription…** and paste:
 
 ```
-https://raw.githubusercontent.com/<your-username>/<repo-name>/main/comics.ics
+https://raw.githubusercontent.com/SamPro882/absolute-comics-release-calendar/main/comics.ics
 ```
 
 Set **Location** to **iCloud** so the calendar shows up on your iPhone too, and set
